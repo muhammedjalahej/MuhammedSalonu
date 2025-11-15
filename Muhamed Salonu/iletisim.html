@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - MUHAMMED SALONU</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar başlıyor -->
+<nav>
+    <div class="container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">MUHAMMED SALONU</a>
+        <!-- Menü linkleri -->
+        <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hizmetlerimiz.html">Hizmetler</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="iletisim.html" class="active">İletişim</a></li>
+        </ul>
+    </div>
+</nav>
+<!-- Navbar bitti -->
+
+<!-- İletişim bölümü başlıyor -->
+<section class="contact-section">
+    <div class="container">
+
+        <!-- Bölüm başlığı -->
+        <h2 class="section-title">İletişim</h2>
+
+        <!-- Grid sistemi -->
+        <div class="contact-grid">
+
+            <!-- Sol taraf: Form -->
+            <div class="contact-form">
+                <!-- Başlık -->
+                <h3 style="color: #d4af37; margin-bottom: 1rem;">Bize Ulaşın</h3>
+
+                <!-- Form başlıyor -->
+                <form action="#" method="post">
+
+                    <!-- Ad Soyad -->
+                    <div class="form-group">
+                        <label for="name">Adınız Soyadınız</label>
+                        <input type="text" id="name" name="name" placeholder="Ad Soyad" required>
+                    </div>
+
+                    <!-- Telefon -->
+                    <div class="form-group">
+                        <label for="phone">Telefon Numarası</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0500 000 00 00" required>
+                    </div>
+
+                    <!-- E-posta -->
+                    <div class="form-group">
+                        <label for="email">E-posta</label>
+                        <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+                    </div>
+
+                    <!-- Hizmet seçimi -->
+                    <div class="form-group">
+                        <label for="service">Hizmet Seçiniz</label>
+                        <select id="service" name="service" required>
+                            <option value="">Seçiniz...</option>
+                            <option value="haircut">Saç Kesimi</option>
+                            <option value="shave">Ustura Tıraşı</option>
+                            <option value="beard">Sakal Düzenleme</option>
+                            <option value="vip">VIP Paket</option>
+                            <option value="other">Diğer</option>
+                        </select>
+                    </div>
+
+                    <!-- Mesaj -->
+                    <div class="form-group">
+                        <label for="message">Mesajınız</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Mesajınızı yazın..."></textarea>
+                    </div>
+
+                    <!-- Gönder butonu -->
+                    <button type="submit" class="btn" style="width: 100%;">Gönder</button>
+
+                </form>
+                <!-- Form bitti -->
+            </div>
+            <!-- Sol taraf bitti -->
+
+            <!-- Sağ taraf: İletişim bilgileri -->
+            <div class="contact-info">
+                <!-- Başlık -->
+                <h3 style="color: #d4af37; margin-bottom: 1rem;">İletişim Bilgileri</h3>
+
+                <!-- Adres -->
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div>
+                        <h4>Adres</h4>
+                        <p>Beşiktaş Mahallesi, Barbaros Bulvarı No: 123 <br>Beşiktaş / İstanbul</p>
+                    </div>
+                </div>
+
+                <!-- Telefon -->
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div>
+                        <h4>Telefon</h4>
+                        <p>+90 (212) 555 01 23</p>
+                    </div>
+                </div>
+
+                <!-- E-posta -->
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div>
+                        <h4>E-posta</h4>
+                        <p>info@muhammedsalonu.com</p>
+                    </div>
+                </div>
+
+                <!-- Çalışma saatleri -->
+                <div class="info-item">
+                    <div class="info-icon">🕒</div>
+                    <div>
+                        <h4>Çalışma Saatleri</h4>
+                        <p>Pzt–Cmt: 09:00 – 21:00 <br> Pazar: 10:00 – 18:00</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Sağ taraf bitti -->
+
+        </div>
+        <!-- Grid bitti -->
+
+    </div>
+</section>
+<!-- İletişim bölümü bitti -->
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2025 Muhammed Salonu. Tüm hakları saklıdır.</p>
+
+        <!-- Sosyal medya ikonları -->
+        <div class="social-links">
+            <a><img src="https://cdn-icons-png.flaticon.com/128/733/733547.png" alt="Facebook"></a>
+            <a><img src="https://cdn-icons-png.flaticon.com/128/174/174855.png" alt="Instagram"></a>
+            <a><img src="https://cdn-icons-png.flaticon.com/128/733/733579.png" alt="Twitter"></a>
+            <a><img src="https://cdn-icons-png.flaticon.com/128/733/733585.png" alt="WhatsApp"></a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
